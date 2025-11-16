@@ -1,1 +1,20 @@
+public class Calculator {
 
+    public int add(int a, int b) {
+        return a + b;
+    }
+
+    public int divide(int a, int b) {
+        if (b == 0) {
+            throw new IllegalArgumentException("Divider cannot be zero.");
+        }
+        return a / b;
+    }
+
+    public static void main(String[] args) {
+        Calculator c = new Calculator();
+
+        System.out.println("Add: " + c.add(5, 7));
+        System.out.println("Divide: " + c.divide(10, 2));
+    }
+}
